@@ -1,0 +1,9 @@
+responses:
+  utter_greet:
+    - text: "Hello 👋 How can I help you?"
+
+  utter_wifi_issue:
+    - text: "Restart router and check cables."
+
+  utter_slow_pc:
+    - text: "Close background apps and clean temporary files."

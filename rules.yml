@@ -1,0 +1,18 @@
+version: "3.1"
+
+rules:
+
+- rule: Greet rule
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Wifi rule
+  steps:
+    - intent: wifi_issue
+    - action: utter_wifi_issue
+
+- rule: Slow PC rule
+  steps:
+    - intent: slow_pc
+    - action: utter_slow_pc

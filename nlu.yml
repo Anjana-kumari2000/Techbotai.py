@@ -1,0 +1,85 @@
+version: "3.1"
+
+nlu:
+
+# ---------------- GREET ----------------
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+    - namaste
+    - hiii
+    - heyy
+
+# ---------------- GOODBYE ----------------
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - tata
+    - see you later
+    - talk to you later
+
+# ---------------- WIFI ISSUE ----------------
+- intent: wifi_issue
+  examples: |
+    - wifi not working
+    - internet slow
+    - network problem
+    - wifi issue
+    - net chal nahi raha
+    - internet not connecting
+    - router problem
+    - wifi disconnect ho raha hai
+
+# ---------------- SLOW PC ----------------
+- intent: slow_pc
+  examples: |
+    - pc slow
+    - computer slow
+    - laptop slow ho gaya
+    - system hang ho raha hai
+    - my pc is very slow
+    - laptop lag kar raha hai
+    - system performance low
+
+# ---------------- VIRUS ISSUE ----------------
+- intent: virus_issue
+  examples: |
+    - virus in my pc
+    - malware problem
+    - system infected
+    - antivirus warning aa rahi hai
+    - pc me virus aa gaya
+    - unwanted popups aa rahe hain
+
+# ---------------- PRINTER ISSUE ----------------
+- intent: printer_issue
+  examples: |
+    - printer not working
+    - printer offline
+    - printer print nahi kar raha
+    - paper jam issue
+    - printer error aa raha hai
+
+# ---------------- SOFTWARE INSTALL ----------------
+- intent: software_install
+  examples: |
+    - software install kaise kare
+    - app install nahi ho raha
+    - installation error
+    - program install problem
+    - setup failed
+
+# ---------------- THANK YOU ----------------
+- intent: thank_you
+  examples: |
+    - thanks
+    - thank you
+    - thnx
+    - thank you so much
+    - ok thanks
